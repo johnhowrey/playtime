@@ -1,0 +1,44 @@
+# Open House Finder Configuration
+# Edit these values to match your search criteria
+
+search:
+  # Location: city and state, or zip code
+  location: "Austin, TX"
+
+  # Price range (in dollars, use 0 for no limit)
+  min_price: 300000
+  max_price: 600000
+
+  # Minimum number of bedrooms (0 for any)
+  min_beds: 3
+
+  # Minimum number of bathrooms (0 for any)
+  min_baths: 2
+
+  # Property types to include: house, condo, townhouse, multi_family
+  # Leave empty for all types
+  property_types:
+    - house
+    - townhouse
+
+  # Minimum square footage (0 for any)
+  min_sqft: 1500
+
+  # Maximum square footage (0 for no limit)
+  max_sqft: 0
+
+  # How many days ahead to look for open houses (1-14)
+  days_ahead: 7
+
+output:
+  # Sort results by: price, date, sqft, beds
+  sort_by: date
+
+  # Sort order: asc or desc
+  sort_order: asc
+
+  # Also save results to an HTML file (true/false)
+  save_html: true
+
+  # HTML output file path
+  html_file: "open_houses.html"
